@@ -1,9 +1,12 @@
 streamlit
 opencv-python
+mediapipe
 numpy
 scipy
 imutils
 pandas
 reportlab
 matplotlib
-dlib @ https://github.com/eddiehe99/dlib-whl/releases/download/v20.0.0/dlib-20.0.0-cp314-cp314-win_amd64.whl
+pillow
+torch
+torchvision

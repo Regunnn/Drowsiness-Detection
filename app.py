@@ -31,7 +31,7 @@ cap = cv2.VideoCapture(0)
 
 # Thresholds
 EAR_THRESHOLD = 0.25
-MAR_THRESHOLD = 0.6
+MAR_THRESHOLD = 0.5
 BLINK_CONSEC_FRAMES = 3
 
 # Counters
